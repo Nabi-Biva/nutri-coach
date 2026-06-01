@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 #gem IA
-gem "ruby_llm", "~> 1.2.0"
+gem "ruby_llm", "~> 1.15.0"
 gem "redcarpet"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.3"
